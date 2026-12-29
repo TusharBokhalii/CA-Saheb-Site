@@ -91,3 +91,134 @@ footer{padding:54px 0 20px;color:#e1e8f5;background:linear-gradient(130deg,#182e
 .inner-crumb{top:14px}.main-nav .nav-contact[aria-current=page]{background:#21469a!important;color:#fff!important}.services-page-card-head h2{font-weight:700}
 
 .about-image-collage .about-image-tall{grid-row:auto}
+
+/* Readability sizing across the site */
+body{font-size:16px}
+.main-nav{font-size:15px}
+.service-dropdown a{font-size:14px}
+.top-contacts a,.hours{font-size:12px}
+.landing-hero-content>p{font-size:21px}
+.landing-button{font-size:15px}
+.landing-about-copy>p:not(.landing-kicker),.landing-cta p{font-size:17px}
+.landing-heading>p{font-size:16px}
+.landing-service-card h3,.landing-process-grid h3{font-size:18px}
+.landing-service-card>p,.landing-service-card>a,.landing-why-grid p,.landing-process-grid p,.landing-insight-card>div>p,.landing-insight-link{font-size:14px}
+.landing-why-grid h3,.landing-insight-card h3{font-size:17px}
+.landing-principle-quote{font-size:15px}
+.landing-principles-grid article>strong{font-size:15px}
+.landing-principles-grid article>span{font-size:12px}
+.landing-contact-grid strong{font-size:15px}
+.landing-contact-grid small{font-size:14px}
+.footer-main>div:first-child p{font-size:14px}
+.footer-nav,.footer-address{font-size:13px}
+.footer-bottom{font-size:12px}
+.inner-page>.wrap>.lead{font-size:20px}
+.contact-page-grid aside p,.detail-card p,.industry-grid p,.why-grid p,.practice-intro p,.service-aside p{font-size:14px}
+.detail-card a,.offer-list li,.aside-link,.related a,.industry-note,.why-section>p:not(.eyebrow),.journey>p:not(.eyebrow){font-size:14px}
+.inquiry-form label{font-size:13px}
+.inquiry-form input,.inquiry-form select,.inquiry-form textarea{font-size:15px}
+@media(max-width:760px){.landing-hero-content>p{font-size:18px}.main-nav .nav-link{font-size:16px}.service-dropdown a{font-size:14px}}
+@media(max-width:480px){.landing-hero-content>p{font-size:17px}.landing-wrap{width:calc(100% - 36px)}.landing-service-grid{grid-template-columns:1fr}.landing-focus-grid,.landing-insight-grid{grid-template-columns:1fr}}
+
+/* Subtle entrance and hover motion */
+.reveal-ready .scroll-reveal{opacity:0;transform:translate3d(0,18px,0);transition:opacity .62s ease,transform .62s cubic-bezier(.2,.7,.2,1);transition-delay:var(--reveal-delay,0ms);will-change:opacity,transform}
+.reveal-ready .scroll-reveal.is-visible{opacity:1;transform:translate3d(0,0,0)}
+.main-nav .nav-link,.service-dropdown a,.landing-service-card,.landing-button,.inner-button,.landing-focus-card,.landing-insight-card{transition:color .2s ease,background-color .2s ease,border-color .2s ease,box-shadow .25s ease,transform .25s ease}
+.main-nav .nav-link:hover{transform:translateY(-1px)}
+.landing-service-card:hover{transform:translateY(-3px);box-shadow:0 12px 24px #172d4b20}
+.service-dropdown a:hover{transform:translateX(3px)}
+@media(max-width:760px){.reveal-ready .scroll-reveal{transform:translate3d(0,12px,0);transition-duration:.48s}}
+@media(prefers-reduced-motion:reduce){.reveal-ready .scroll-reveal{opacity:1;transform:none;transition:none;will-change:auto}.main-nav .nav-link,.service-dropdown a,.landing-service-card,.landing-button,.inner-button,.landing-focus-card,.landing-insight-card{transition:none}}
+
+/* Shared professional typography: Playfair Display headings and Inter UI/body */
+:root{--serif:var(--font-playfair),Georgia,'Times New Roman',serif;--sans:var(--font-inter),Arial,Helvetica,sans-serif}
+body,.landing-page{font-family:var(--sans)!important}
+h1,h2,h3,h4,h5,h6,.landing-page h1,.landing-page h2,.landing-page h3,.landing-page h4,.landing-page h5,.landing-page h6,.inner-page h1,.inner-page h2,.inner-page h3,.inner-page h4,.inner-page h5,.inner-page h6{font-family:var(--serif)!important;letter-spacing:-.02em}
+p,li,label,small,input,select,textarea,button,.landing-page p,.landing-page li,.inner-page p,.inner-page li{font-family:var(--sans)!important}
+.landing-principle-quote{font-style:italic}
+@media(max-width:700px){h1,h2,h3,h4,h5,h6,.landing-page h1,.landing-page h2,.landing-page h3,.landing-page h4,.landing-page h5,.landing-page h6,.inner-page h1,.inner-page h2,.inner-page h3,.inner-page h4,.inner-page h5,.inner-page h6{letter-spacing:-.015em}}
+
+/* FAQ accordion */
+.contact-faq .faq-item{min-width:0;overflow:hidden;border:1px solid #cbd8eb;border-radius:9px;background:#fff;transition:border-color .24s ease,box-shadow .24s ease,background-color .24s ease}
+.contact-faq .faq-item:hover{border-color:#aebfdd;box-shadow:0 5px 15px #19396b12}
+.contact-faq .faq-item-open{border-color:#a9bddc;background:#fcfdff;box-shadow:0 6px 18px #19396b14}
+.faq-item-heading{margin:0}
+.contact-faq .faq-question{width:100%;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:15px 19px;border:0;background:transparent;color:#21469a;text-align:left;font-size:15px;font-weight:650;line-height:1.45;cursor:pointer}
+.contact-faq .faq-question:focus-visible{outline:2px solid #b68a28;outline-offset:-4px;border-radius:8px}
+.faq-toggle-icon{display:grid;place-items:center;flex:none;width:22px;height:22px;color:#c49100;font-size:21px;font-weight:500;line-height:1;transition:transform .28s ease,color .2s ease}
+.faq-item-open .faq-toggle-icon{transform:rotate(45deg);color:#21469a}
+.faq-panel{display:grid;grid-template-rows:0fr;opacity:0;visibility:hidden;transition:grid-template-rows .36s cubic-bezier(.2,.7,.2,1),opacity .22s ease,visibility 0s linear .36s}
+.faq-item-open .faq-panel{grid-template-rows:1fr;opacity:1;visibility:visible;transition:grid-template-rows .36s cubic-bezier(.2,.7,.2,1),opacity .22s ease,visibility 0s}
+.faq-panel-inner{min-height:0;overflow:hidden}
+.faq-panel p{margin:0;padding:0 19px 17px;color:#5f6d82;font-size:14px;line-height:1.7}
+@media(prefers-reduced-motion:reduce){.contact-faq .faq-item,.faq-toggle-icon,.faq-panel{transition:none}}
+
+/* Stick only the white navigation row; leave the blue contact strip in flow */
+html{scroll-padding-top:80px}
+.site-header{position:relative;top:auto;z-index:50}
+.header-shell{position:relative;top:auto;z-index:50;border-bottom:1px solid transparent;box-shadow:0 0 0 transparent;transition:box-shadow .24s ease,border-color .24s ease,background-color .24s ease}
+.site-header.has-sticky-nav{padding-bottom:var(--sticky-nav-height,80px)}
+.site-header.has-sticky-nav .header-shell{position:fixed;top:0;left:0;right:0;border-bottom-color:#dfe6f1;box-shadow:0 5px 16px #142b5414}
+@media(max-width:760px){:root{--sticky-nav-height:72px}}
+
+/* Hide native scrollbar visuals; the accessible custom thumb keeps scrolling functional */
+html{scrollbar-width:none}
+html::-webkit-scrollbar{display:none;width:0;height:0}
+.custom-scrollbar-thumb{position:fixed;top:0;right:0;z-index:100;display:block;width:16px;margin:0;padding:0;border:0;border-radius:0;background:transparent;cursor:grab;touch-action:none;transform:translate3d(0,0,0);transition:height .16s ease;}
+.custom-scrollbar-thumb[hidden]{display:none}
+.custom-scrollbar-thumb:before{content:"";position:absolute;top:5px;right:4px;bottom:5px;width:5px;border-radius:999px;background:#21469a;transition:width .18s ease,background-color .2s ease,box-shadow .2s ease}
+.custom-scrollbar-thumb:hover:before{width:7px;background:#c99a14;box-shadow:0 1px 8px #21469a35}
+.custom-scrollbar-thumb.is-dragging{cursor:grabbing}
+.custom-scrollbar-thumb.is-dragging:before{width:7px;background:#c99a14}
+.custom-scrollbar-thumb:focus-visible{outline:none}
+.custom-scrollbar-thumb:focus-visible:before{box-shadow:0 0 0 2px #fff,0 0 0 4px #c99a14}
+@media(max-width:600px){.custom-scrollbar-thumb{width:12px}.custom-scrollbar-thumb:before{right:3px;width:4px}.custom-scrollbar-thumb:hover:before,.custom-scrollbar-thumb.is-dragging:before{width:6px}}
+@media(prefers-reduced-motion:reduce){.custom-scrollbar-thumb,.custom-scrollbar-thumb:before{transition:none}}
+
+/* Consistent site-wide interaction motion */
+a,button,[role=button]{transition-property:color,background-color,border-color,box-shadow,transform;transition-duration:.2s;transition-timing-function:cubic-bezier(.2,.7,.2,1)}
+a:hover{color:#b28600}
+button:not(:disabled):hover{transform:translateY(-1px)}
+.services-page-card,.team-practice-grid>article,.industries-page-grid article,.policy-info-grid article,.terms-cards article,.disclaimer-cards article,.about-values-grid article,.about-mission-grid article,.detail-card,.why-grid>div{transition:transform .24s cubic-bezier(.2,.7,.2,1),box-shadow .24s ease,border-color .24s ease}
+.services-page-card:hover,.team-practice-grid>article:hover,.industries-page-grid article:hover,.policy-info-grid article:hover,.terms-cards article:hover,.disclaimer-cards article:hover,.about-values-grid article:hover,.about-mission-grid article:hover,.detail-card:hover,.why-grid>div:hover{transform:translateY(-2px);box-shadow:0 9px 22px #19396b16}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}.reveal-ready .scroll-reveal{opacity:1;transform:none}}
+
+/* Animated active-page treatment for primary navigation */
+.main-nav .nav-link{isolation:isolate;transition:color .22s ease,transform .22s ease}
+.main-nav .nav-link:before{content:"";position:absolute;z-index:-1;inset:3px -9px 1px;border-radius:6px;background:#eef4ff;opacity:0;transform:scale(.94);transition:opacity .22s ease,transform .26s cubic-bezier(.2,.7,.2,1)}
+.main-nav .nav-link:after{content:"";position:absolute;left:0;right:0;bottom:3px;height:2px;border-radius:2px;background:linear-gradient(90deg,#d5a400,#21469a);transform:scaleX(0);transform-origin:center;transition:transform .3s cubic-bezier(.2,.7,.2,1)}
+.main-nav .nav-link[aria-current="page"]{color:#173878;font-weight:600;border-bottom:0}
+.main-nav .nav-link[aria-current="page"]:before{opacity:1;transform:scale(1)}
+.main-nav .nav-link[aria-current="page"]:after{transform:scaleX(1)}
+.main-nav .nav-link:not([aria-current="page"]):hover:after{transform:scaleX(.55)}
+.main-nav .nav-contact[aria-current="page"]{background:#173878!important;box-shadow:inset 0 0 0 1px #edc64f,0 5px 14px #18387925}
+.main-nav .nav-link:before{display:none}
+.main-nav .nav-link[aria-current="page"]{border-bottom:0!important;background:transparent!important}
+@media(max-width:760px){.main-nav .nav-link:before{inset:4px -8px 4px}.main-nav .nav-link:after{left:auto;right:4px;bottom:50%;width:3px;height:18px;transform:translateY(50%) scaleY(0);transform-origin:center}.main-nav .nav-link[aria-current="page"]:after{transform:translateY(50%) scaleY(1)}.main-nav .nav-link:not([aria-current="page"]):hover:after{transform:translateY(50%) scaleY(.55)}}
+
+/* Keep service card titles crisp and businesslike */
+.landing-service-card h3,.landing-focus-card h3,.landing-insight-card h3{font-family:var(--sans)!important;font-size:18px;font-weight:600;letter-spacing:-.015em;line-height:1.4}
+.landing-page article h2,.landing-page article h3,.inner-page article h2,.inner-page article h3{font-family:var(--sans)!important;font-weight:600;letter-spacing:-.015em}
+
+/* Focused WhatsApp action gets a restrained green pulse */
+.whatsapp-float{isolation:isolate;overflow:visible;transition:transform .22s cubic-bezier(.2,.7,.2,1),background-color .22s ease,box-shadow .22s ease}
+.whatsapp-float:before{content:"";position:absolute;z-index:-1;inset:0;border:2px solid #258b57;border-radius:inherit;opacity:0;pointer-events:none;animation:whatsapp-focus-pulse 2.4s ease-out infinite}
+.whatsapp-float:hover{transform:translateY(-3px) scale(1.06);background:#1f784b;box-shadow:0 8px 22px #14291e55}
+.whatsapp-float:hover:before{animation-duration:1.5s}
+.whatsapp-float:focus-visible:before{opacity:1;border-color:#8ed7aa;transform:scale(1.14)}
+.whatsapp-float:active{transform:scale(.96)}
+@keyframes whatsapp-focus-pulse{0%{opacity:.55;transform:scale(1)}100%{opacity:0;transform:scale(1.42)}}
+@media(prefers-reduced-motion:reduce){.whatsapp-float{transition:none}.whatsapp-float:hover:before{animation:none}}
+
+/* Small, consistent micro-interactions across cards and actions */
+.landing-service-card,.landing-why-grid article,.landing-process-grid article,.landing-principles-grid article,.services-page-card,.services-page-why,.services-industry-grid article,.team-practice-grid>article,.industries-page-grid article,.policy-info-grid article,.terms-cards article,.disclaimer-cards article,.about-values-grid article,.about-mission-grid article,.detail-card,.why-grid>div,.metric-grid>div{transition:transform .24s cubic-bezier(.2,.7,.2,1),box-shadow .24s ease,border-color .24s ease,background-color .24s ease}
+.landing-service-card:hover,.landing-why-grid article:hover,.landing-process-grid article:hover,.landing-principles-grid article:hover,.services-page-card:hover,.services-page-why:hover,.services-industry-grid article:hover,.team-practice-grid>article:hover,.industries-page-grid article:hover,.policy-info-grid article:hover,.terms-cards article:hover,.disclaimer-cards article:hover,.about-values-grid article:hover,.about-mission-grid article:hover,.detail-card:hover,.why-grid>div:hover,.metric-grid>div:hover{transform:translateY(-2px) scale(1.005);box-shadow:0 9px 22px #19396b16}
+.services-page-card:hover,.landing-service-card:hover{border-color:#c5d4eb}
+.landing-service-icon svg,.services-page-card-head>span svg,.services-industry-grid article>svg,.team-practice-grid article>section>svg,.industries-page-grid article>section>svg,.about-values-grid article>svg,.about-mission-grid article>svg{transition:transform .24s cubic-bezier(.2,.7,.2,1),color .2s ease}
+.landing-service-card:hover .landing-service-icon svg,.services-page-card:hover .services-page-card-head>span svg,.services-industry-grid article:hover>svg,.team-practice-grid article:hover>section>svg,.industries-page-grid article:hover>section>svg,.about-values-grid article:hover>svg,.about-mission-grid article:hover>svg{transform:translateY(-2px) scale(1.06)}
+.team-practice-grid>article>div img,.industries-page-grid article>div img,.about-image-collage img{transition:transform .4s cubic-bezier(.2,.7,.2,1)}
+.team-practice-grid>article:hover>div img,.industries-page-grid article:hover>div img,.about-image-collage>div:hover img{transform:scale(1.025)}
+.landing-button svg,.inner-button svg,.inner-action svg,.landing-service-card>a svg,.landing-insight-link svg,.related-services a svg,.contact-consult-card>a svg{transition:transform .2s ease}
+.landing-button:hover svg,.inner-button:hover svg,.inner-action:hover svg,.landing-service-card>a:hover svg,.landing-insight-link:hover svg,.related-services a:hover svg,.contact-consult-card>a:hover svg{transform:translateX(3px)}
+.landing-button:active,.inner-button:active,.inner-action:active,.main-nav .nav-contact:active{transform:translateY(0) scale(.98)}
+@media(hover:none){.landing-button:active,.inner-button:active,.inner-action:active,.main-nav .nav-contact:active{transform:scale(.98)}.landing-service-card:active,.landing-focus-card:active,.landing-insight-card:active,.services-page-card:active,.team-practice-grid>article:active{transform:scale(.995)}}
